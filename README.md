@@ -123,7 +123,7 @@ ospecon-healthcare-bi-dashboard/
 
 * **Martin Bentancor** ([@bentadev](https://github.com/bentadev))
 * **Rosmery Ramírez** ([@ros-arango](https://github.com/ros-arango))
-* **María Mammani** ([@yanin-dev](https://github.com/yanin-dev))
+* **María Mamani** ([@yanin-dev](https://github.com/yanin-dev))
 * **Emmanuel Flores** ([@Emmaflores94](https://github.com/Emmaflores94))
 
 **Docente:** María del Carmen Acri — *IFTS N°33 (Tecnicatura Superior en Ciencias de Datos e IA)*
